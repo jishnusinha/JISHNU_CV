@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jishnu Sinha • Senior Full Stack Developer</title>
+  <style>
+    /* ---------- THEME TOKENS ---------- */
+    :root{ --radius:18px; --shadow:0 6px 18px rgba(0,0,0,.06); }
+    [data-theme="light"]{
+      --bg:#f5f2ce;           /* requested light base */
+      --card:#fffdf1;         /* soft card on warm paper */
+      --muted:#0b4f7a;        /* olive-brown text for secondary */
+      --text:#1b1b1b;         /* body text */
+      --accent:#2b6cb0;       /* links/buttons */
+      --chip:#fff7cc;         /* subtle pill */
+      --border:#e4dfb2;       /* delicate border */
+      --avatar1:#032d37; --avatar2:#b08968;
+      --header-glow:radial-gradient(1200px 420px at -5% -10%, rgba(255,244,180,.9) 0%, transparent 60%);
+    }
+    [data-theme="dark"]{
+      --bg:#0b0d12; --card:#121622; --muted:#9aa4b2; --text:#e6eaf2; --accent:#64b5f6; --chip:#1b2335; --border:#252b3a; --avatar1:#2e3a5f; --avatar2:#1b2335; --header-glow:radial-gradient(1200px 420px at -5% -10%, #1a2133 0%, transparent 60%);
+    }
+
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0; font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial; color:var(--text); background:linear-gradient(180deg,var(--bg) 0%, #fffbea 60%, #fef6d6 100%);}    
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    .container{max-width:1100px; margin-inline:auto; padding:24px;}
+
+    /* ---------- HEADER ---------- */
+    .header{display:grid; gap:16px; align-items:center; grid-template-columns: 100px 1fr auto; padding:20px; border:1px solid var(--border); border-radius:var(--radius); background:var(--header-glow), var(--card); position:sticky; top:0; z-index:5; box-shadow:var(--shadow); backdrop-filter:saturate(140%) blur(6px)}
+    .avatar{width:100px; height:100px; border-radius:16px; background:linear-gradient(135deg,var(--avatar1),var(--avatar2)); display:grid; place-items:center; font-weight:800; font-size:28px; color:#fff; border:1px solid var(--border)}
+    .title h1{margin:0; font-size:28px; letter-spacing:.4px}
+    .title p{margin:4px 0 0; color:var(--muted)}
+    .actions{display:flex; gap:10px}
+    .btn{appearance:none; border:1px solid var(--border); background:var(--chip); color:var(--text); padding:10px 14px; border-radius:12px; cursor:pointer; font-weight:650; transition:.2s transform,.2s background}
+    .btn:hover{transform:translateY(-1px)}
+
+    .grid{display:grid; gap:20px; margin-top:20px; grid-template-columns: 320px 1fr}
+    @media (max-width: 900px){ .header{grid-template-columns:72px 1fr} .avatar{width:72px;height:72px;font-size:22px} .actions{grid-column:1/-1} .grid{grid-template-columns:1fr} }
+
+    .card{background:var(--card); border:1px solid var(--border); border-radius:var(--radius); padding:20px; box-shadow:0 4px 8px rgba(0,0,0,0.03)}
+    .card h2{margin:0 0 12px; font-size:18px; letter-spacing:.4px}
+    .muted{color:var(--muted)} .list{display:grid; gap:10px}
+    .contact{display:grid; gap:10px} .contact a,.contact div{display:flex; gap:10px; align-items:center}
+    .chip{display:inline-block; padding:6px 10px; border-radius:999px; background:var(--chip); border:1px solid var(--border); margin:6px 6px 0 0; font-size:13px}
+    .section{display:grid; gap:16px}
+    .item h3{margin:0; font-size:16px}
+    .item .meta{font-size:13px; color:var(--muted); margin-top:2px}
+    .item ul{margin:10px 0 0 18px} .item ul li{margin:6px 0}
+    .badge{font-size:12px; padding:3px 8px; border-radius:999px; border:1px solid var(--border); background:linear-gradient(180deg,#fff8cc,#fff3a3)}
+
+    /* print */
+    @media print{ body{background:#fff; color:#000} .header{position:static; background:#fff; border-color:#ddd; box-shadow:none} .card{border-color:#ddd; box-shadow:none} a{color:#000} .btn{display:none} }
+
+    /* diagnostics panel */
+    details.test{margin-top:20px}
+    details.test summary{cursor:pointer; font-weight:700}
+    .ok{color:#207227} .fail{color:#a83232}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="avatar" aria-hidden="true">JS</div>
+      <div class="title">
+        <h1>Jishnu Sinha</h1>
+        <p>Senior Full Stack Developer • React · Angular · Node.js · MongoDB · Ionic · AWS</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://github.com/jishnusinha" target="_blank" rel="noopener">Github</a>
+        <a class="btn" href="https://www.linkedin.com/in/jishnu-sinha-328b28103/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </header>
+
+    <main class="grid">
+      <aside class="section card" aria-label="Sidebar">
+        <h2>Contact</h2>
+        <div class="contact">
+          <a href="tel:+9107384015422">📞 +91 07384015422</a>
+          <a href="mailto:jishnusinha05@gmail.com">✉️ jishnusinha05@gmail.com</a>
+          <div>📍 Asansol, West Bengal</div>
+        </div>
+
+        <h2 style="margin-top:18px">Technical Skills</h2>
+        <div>
+          <div class="chip">React.js</div>
+          <div class="chip">Angular</div>
+          <div class="chip">RxJS</div>
+          <div class="chip">NgRx</div>
+          <div class="chip">Reactive Forms</div>
+          <div class="chip">Route Guards</div>
+          <div class="chip">HTTP Interceptors</div>
+          <div class="chip">Lazy Loading</div>
+          <div class="chip">OnPush Change Detection</div>
+          <div class="chip">Ionic (Web & Mobile)</div>
+          <div class="chip">Node.js</div>
+          <div class="chip">Express.js</div>
+          <div class="chip">MongoDB</div>
+          <div class="chip">Redux</div>
+          <div class="chip">Context API</div>
+          <div class="chip">WebSockets</div>
+          <div class="chip">JWT</div>
+          <div class="chip">OAuth</div>
+          <div class="chip">API Key Encryption</div>
+          <div class="chip">Redis</div>
+          <div class="chip">Socket.IO</div>
+          <div class="chip">Event‑Driven Architecture</div>
+          <div class="chip">Dynamic Form Builders</div>
+          <div class="chip">Chakra UI</div>
+          <div class="chip">Ionic Components</div>
+          <div class="chip">AWS (EC2, S3, Lambda)</div>
+          <div class="chip">CI/CD</div>
+        </div>
+
+        <h2 style="margin-top:18px">Education</h2>
+        <div class="list">
+          <div>
+            <strong>B.Tech – Mechanical Engineering</strong>
+            <div class="meta">Asansol Engineering College, MAKAUT · Jul 2017 · CGPA: 7.3 · Asansol, WB</div>
+          </div>
+          <div>
+            <strong>Higher Secondary (WBCHSE)</strong>
+            <div class="meta">Shantinagar Vidya Mandir · May 2013 · 68% · Asansol, WB</div>
+          </div>
+        </div>
+      </aside>
+
+      <section class="section" aria-label="Main content">
+        <article class="card">
+          <h2>Professional Summary</h2>
+          <p>Enthusiastic and skilled Full Stack Developer with expertise in web and mobile application development, API design, state management, workflow automation, and real-time data processing. Proficient in React.js, Angular, Node.js, MongoDB, Ionic, and AWS, with a strong background in building scalable enterprise solutions, financial transaction systems, and dynamic form builders. Passionate about optimizing performance, enhancing security, and automating business operations.</p>
+        </article>
+
+        <article class="card">
+          <h2>Work Experience</h2>
+
+          <div class="item">
+            <h3>TGB Infotech <span class="badge">Senior Full Stack Developer</span></h3>
+            <div class="meta">Mar 2022 – Present</div>
+            <p>Designed and developed enterprise-grade applications that streamlined business operations, automated workflows, and optimized real-time financial transactions. Built scalable, secure, and high-performance platforms across web and mobile.</p>
+          </div>
+
+          <div class="item">
+            <h3>Online Gaming & Lottery Management System</h3>
+            <div class="meta">Key Contributions</div>
+            <ul>
+              <li>Architected a multi-role access model (Super Admin, Admin, Stokez, Agents, Players) with robust RBAC and data security.</li>
+              <li>Built a real-time ticket processing engine for lottery draws, result updates, and prize distributions.</li>
+              <li>Developed a ledger-based wallet system enabling secure balance transfers, credit/debit transactions, and commission earnings.</li>
+              <li>Delivered automated reporting dashboards with live financial insights and agent performance tracking.</li>
+              <li>Integrated Redux for state management and Socket.IO for instant updates; implemented JWT, API encryption, and fraud detection.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>Dynamic Form Builder & Workflow Automation</h3>
+            <div class="meta">Key Contributions</div>
+            <ul>
+              <li>Built a modular, drag‑and‑drop form engine supporting nested fields, validation rules, and multi‑step workflows.</li>
+              <li>Implemented a real‑time automation system with custom business logic, approvals, and automatic task execution.</li>
+              <li>Designed a recursive data model with MongoDB references for efficient storage and retrieval.</li>
+              <li>Added conditional field logic to dynamically adapt the UI; React + Redux for a seamless experience.</li>
+              <li>Enabled workflow execution tracking with visual statuses and detailed audit logs.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>EMS – Enterprise Management System (Hybrid Mobile/Web)</h3>
+            <div class="meta">Key Contributions</div>
+            <ul>
+              <li>Delivered a responsive, mobile‑first app using Ionic/Angular for iOS, Android, and Web.</li>
+              <li>Implemented real‑time inventory with barcode scanning, batch handling, and low‑stock alerts.</li>
+              <li>Built invoice generation with dynamic templates, tax calculations, and PDF export.</li>
+              <li>Adopted offline‑first architecture (Ionic Storage, IndexedDB) for seamless low‑connectivity use.</li>
+              <li>Integrated secure auth (JWT, role‑based sessions, OAuth) and multi‑gateway payments with tracking.</li>
+            </ul>
+          </div>
+
+          <hr style="border:none; border-top:1px solid var(--border); margin:18px 0"/>
+
+          <div class="item">
+            <h3>Extra Insights Pvt. Ltd. <span class="badge">Full Stack Developer</span></h3>
+            <div class="meta">Mar 2020 – Mar 2022</div>
+            <ul>
+              <li>Led extensive Angular development across multiple apps: scalable module architecture, lazy-loaded routes, and reusable component libraries.</li>
+              <li>Implemented Reactive Forms with custom validators, route guards, and HTTP interceptors for security and UX.</li>
+              <li>State management with NgRx (Store/Effects), RxJS streams, and performance tuning using OnPush change detection.</li>
+              <li>Built REST APIs with Node.js/Express and designed schemas/aggregations in MongoDB.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>InvigorateCloud Pvt. Ltd. <span class="badge">Cloud Developer</span></h3>
+            <div class="meta">Sep 2019 – Mar 2020 · Kolkata, West Bengal</div>
+            <ul>
+              <li>Developed full‑stack apps with Angular, Node.js, and MongoDB.</li>
+              <li>Built admin panels to enhance operational efficiency.</li>
+              <li>Established Git workflows and CI/CD pipelines.</li>
+              <li>Deployed scalable solutions on AWS (Elastic Beanstalk, Lambda).</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>Accuserves Infotech Pvt. Ltd. <span class="badge">Cloud System Engineer</span></h3>
+            <div class="meta">Aug 2018 – Sep 2019 · Asansol, West Bengal</div>
+            <ul>
+              <li>Configured Joomla and WordPress on EC2 with RDS.</li>
+              <li>Managed static hosting using S3 and Route 53.</li>
+              <li>Maintained C‑Panel hosting and scalable virtual servers with load balancers and auto‑scaling.</li>
+            </ul>
+          </div>
+        </article>
+
+        
+      </section>
+    </main>
+  </div>
+
+  <script>
+    // ---------- Theme toggle, no external dependencies ----------
+    (function(){
+      const btn = document.getElementById('themeBtn');
+      const saved = localStorage.getItem('cv-theme');
+      if(saved){ document.documentElement.setAttribute('data-theme', saved); }
+      updateBtn();
+      btn.addEventListener('click', ()=>{
+        const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('cv-theme', next);
+        updateBtn();
+      });
+      function updateBtn(){
+        btn.textContent = document.documentElement.getAttribute('data-theme') === 'dark' ? 'Light Theme' : 'Dark Theme';
+      }
+    })();
+
+    // ---------- Error shield: ignore noisy MetaMask connection errors ----------
+    (function(){
+      const log = (msg)=>{
+        const el = document.getElementById('note-log');
+        if(!el) return;
+        const item = document.createElement('div');
+        item.textContent = msg;
+        el.appendChild(item);
+      };
+      const isMetaMaskNoise = (message='')=>{
+        return /metamask/i.test(message) || /Failed to connect to MetaMask/i.test(message);
+      };
+      window.addEventListener('error', (ev)=>{
+        if(isMetaMaskNoise(ev.message)){
+          ev.preventDefault();
+          log('Note: Suppressed external MetaMask error so the page continues to work.');
+        }
+      });
+      window.addEventListener('unhandledrejection', (ev)=>{
+        const msg = (ev.reason && (ev.reason.message || String(ev.reason))) || '';
+        if(isMetaMaskNoise(msg)){
+          ev.preventDefault();
+          log('Note: Suppressed external MetaMask promise error.');
+        }
+      });
+    })();
+
+    // ---------- TESTS (no MetaMask, no external scripts) ----------
+    (function runTests(){
+      const out = document.getElementById('test-output');
+      const results = [];
+      function t(name, fn){
+        try { fn(); results.push({name, ok:true}); }
+        catch(e){ results.push({name, ok:false, err:e}); }
+      }
+
+      // Test 1: Required sections exist
+      t('Has header/title', ()=>{
+        if(!document.querySelector('.header .title h1')) throw new Error('title missing');
+      });
+
+      // Test 2: Theme toggle updates attribute
+      t('Theme toggle works', ()=>{
+        const prev = document.documentElement.getAttribute('data-theme');
+        document.getElementById('themeBtn').click();
+        const now = document.documentElement.getAttribute('data-theme');
+        if(prev === now) throw new Error('theme attribute unchanged');
+        // revert
+        document.getElementById('themeBtn').click();
+      });
+
+      // Test 3: Ensure no MetaMask access attempted
+      t('No MetaMask calls present', ()=>{
+        const html = document.documentElement.outerHTML;
+        if(/metamask|ethereum\.|window\.ethereum/gi.test(html)) throw new Error('unexpected MetaMask reference');
+      });
+
+      // Test 4: Error shield suppresses MetaMask "error" events
+      t('MetaMask error is suppressed', ()=>{
+        let prevented = false;
+        const temp = (e)=>{ if(/MetaMask/i.test(e.message)) prevented = e.defaultPrevented; };
+        window.addEventListener('error', temp, { once:true });
+        const evt = new ErrorEvent('error', { message:'Failed to connect to MetaMask' });
+        const ok = window.dispatchEvent(evt);
+        // If our shield prevented default, dispatchEvent returns true but defaultPrevented should be true
+        if(!evt.defaultPrevented) throw new Error('MetaMask error not prevented');
+      });
+
+      // Test 5: Error shield suppresses MetaMask "unhandledrejection"
+      t('MetaMask promise rejection is suppressed', ()=>{
+        const evt = new PromiseRejectionEvent('unhandledrejection', { reason: new Error('Failed to connect to MetaMask') });
+        window.dispatchEvent(evt);
+        if(!evt.defaultPrevented) throw new Error('MetaMask rejection not prevented');
+      });
+
+      // Render results
+      const ok = results.every(r=>r.ok);
+      out.innerHTML = (ok? '<span class="ok">All tests passed</span>' : '<span class="fail">Some tests failed</span>') +
+        '<ul>' + results.map(r=>`<li>${r.ok? '✅' : '❌'} ${r.name}${r.ok? '' : ' — ' + r.err}</li>`).join('') + '</ul>';
+    })();
+  </script>
+</body>
+</html>
